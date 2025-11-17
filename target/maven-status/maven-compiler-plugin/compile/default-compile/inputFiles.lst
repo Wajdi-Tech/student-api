@@ -1,0 +1,5 @@
+/home/masterw/student-api/src/main/java/com/example/studentapi/StudentApiApplication.java
+/home/masterw/student-api/src/main/java/com/example/studentapi/controller/StudentController.java
+/home/masterw/student-api/src/main/java/com/example/studentapi/entity/Etudiant.java
+/home/masterw/student-api/src/main/java/com/example/studentapi/repository/EtudiantRepository.java
+/home/masterw/student-api/src/main/java/com/example/studentapi/service/EtudiantService.java
